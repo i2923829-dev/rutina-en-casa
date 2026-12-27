@@ -5,8 +5,9 @@ param(
   [string]$KeystorePassword = '',
   [string]$KeyAlias = 'rutina',
   [string]$KeyPassword = '',
-  [string]$VersionName = '1.0.0',
-  [int]$VersionCode = 1
+  [string]$VersionName = '1.1.0',
+  [int]$VersionCode = 2,
+  [string]$ApkBaseName = 'RutinaParaMiAmor'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -134,7 +135,7 @@ Write-Output '5/7 classes.dex incorporado'
 
 $alignedApk = Join-Path $buildDir 'aligned.apk'
 Invoke-Native $zipalign @('-f', '4', $baseApk, $alignedApk) | Out-Null
-$finalApk = Join-Path $distDir ('RutinaEnCasa-v' + $VersionName + '.apk')
+$finalApk = Join-Path $distDir ($ApkBaseName + '-v' + $VersionName + '.apk')
 if (Test-Path $finalApk) { Remove-Item -Force $finalApk }
 Invoke-Native $apksigner @(
   'sign', '--ks', $Keystore, '--ks-key-alias', $KeyAlias,

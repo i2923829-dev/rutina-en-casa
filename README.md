@@ -1,12 +1,12 @@
-# Rutina en Casa
+# Rutina para mi amor
 
-Aplicación de entrenamiento de 2 días a la semana: **lunes: Torso y Core** y **miércoles: Piernas y Glúteos**. Incluye versión web en un solo archivo (`rutina_en_casa.html`) y aplicación Android instalable (APK).
+Aplicación de entrenamiento de 2 días a la semana: **lunes: Torso y Core** y **miércoles: Piernas y Glúteos**. Incluye versión web en un solo archivo (`rutina_en_casa.html`) y aplicación Android instalable (APK) con logo de corazón con los colores de la bandera de Bolivia y las iniciales **I+M**.
 
 ## Descargar la app para Android
 
 Descarga el APK directamente:
 
-- **[Descargar RutinaEnCasa-v1.0.0.apk](https://github.com/i2923829-dev/rutina-en-casa/releases/download/v1.0.0/RutinaEnCasa-v1.0.0.apk)**
+- **[Descargar RutinaParaMiAmor-v1.1.0.apk](https://github.com/i2923829-dev/rutina-en-casa/releases/download/v1.1.0/RutinaParaMiAmor-v1.1.0.apk)**
 - [Ver la última versión publicada](https://github.com/i2923829-dev/rutina-en-casa/releases/latest)
 - Requisitos: Android 6.0 o superior y conexión a internet para enviar el resumen final.
 
@@ -40,10 +40,10 @@ Requisitos:
 - Keystore de firma en `.signing/rutina-en-casa-release.jks` y contraseña en `.signing/keystore-password.txt` (carpeta ignorada por Git; guarda una copia de seguridad)
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File android\build-apk.ps1 -VersionName 1.0.0 -VersionCode 1
+powershell -ExecutionPolicy Bypass -File android\build-apk.ps1 -VersionName 1.1.0 -VersionCode 2
 ```
 
-El APK firmado se genera en `dist/RutinaEnCasa-v1.0.0.apk`.
+El APK firmado se genera en `dist/RutinaParaMiAmor-v1.1.0.apk`.
 
 ## Privacidad
 

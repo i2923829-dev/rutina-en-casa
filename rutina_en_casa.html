@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#0e2a22" />
-  <meta name="description" content="Rutina en Casa: entrenamiento de 2 días a la semana con calendario, Coach IA y seguimiento diario." />
-  <title>Rutina en Casa · Tu entrenamiento de hoy</title>
+  <meta name="description" content="Rutina para mi amor: entrenamiento de 2 días a la semana con calendario, Coach IA y seguimiento diario." />
+  <title>Rutina para mi amor · Tu entrenamiento de hoy</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -80,10 +80,10 @@
     .page { max-width: 1200px; margin: 0 auto; padding: 20px 20px 40px; }
     .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 18px; padding: 2px 2px; }
     .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; min-width: 0; }
-    .brand-mark { width: 44px; height: 44px; border-radius: 14px; background: var(--ink); color: var(--lime); display: grid; place-items: center; box-shadow: 0 8px 20px rgba(20, 35, 30, 0.18); flex-shrink: 0; }
-    .brand-mark svg { width: 24px; height: 24px; }
+    .brand-mark { width: 46px; height: 46px; display: grid; place-items: center; flex-shrink: 0; filter: drop-shadow(0 6px 12px rgba(20, 35, 30, 0.16)); }
+    .brand-mark svg { width: 100%; height: 100%; display: block; }
     .brand-text { min-width: 0; }
-    .brand-text strong { display: block; font-weight: 800; font-size: 1.04rem; letter-spacing: -0.03em; line-height: 1.15; }
+    .brand-text strong { display: block; font-weight: 800; font-size: 1.04rem; letter-spacing: -0.03em; line-height: 1.15; white-space: nowrap; }
     .brand-text small { display: block; color: var(--muted); font-size: 0.74rem; font-weight: 600; letter-spacing: 0.02em; margin-top: 1px; }
     .topbar-right { display: flex; align-items: center; gap: 9px; flex-shrink: 0; }
     .privacy-chip { display: inline-flex; align-items: center; gap: 6px; font-size: 0.73rem; font-weight: 600; color: var(--muted); background: rgba(255, 255, 255, 0.72); border: 1px solid var(--line); padding: 8px 12px; border-radius: 999px; white-space: nowrap; }
@@ -710,7 +710,7 @@
       .summary-footer .btn-main { width: 100%; }
     }
     @media (max-width: 430px) {
-      .brand-mark { width: 40px; height: 40px; border-radius: 13px; }
+      .brand-mark { width: 42px; height: 42px; }
       .brand-text strong { font-size: 0.96rem; }
       .brand-text small { font-size: 0.68rem; }
       .top-date { font-size: 0.72rem; padding: 7px 10px; gap: 5px; }
@@ -760,9 +760,19 @@
       .answer-input { padding: 0 11px; font-size: 0.8rem; }
       .btn-send { padding: 0 12px; }
     }
+    @media (max-width: 380px) {
+      .brand { gap: 9px; }
+      .brand-mark { width: 38px; height: 38px; }
+      .brand-text strong { font-size: 0.9rem; }
+      .top-date { font-size: 0.68rem; padding: 6px 9px; gap: 4px; }
+    }
     @media (max-width: 350px) {
       .top-date svg { display: none; }
+      .brand { gap: 8px; }
+      .brand-mark { width: 35px; height: 35px; }
       .brand-text small { display: none; }
+      .brand-text strong { font-size: 0.86rem; }
+      .top-date { padding: 6px 8px; }
       .hero h1 { font-size: 1.85rem; }
       .opt-sub { font-size: 0.55rem; }
       .answer-row { flex-wrap: wrap; }
@@ -778,12 +788,26 @@
 <body>
   <div class="page">
     <header class="topbar">
-      <a class="brand" href="#" id="brandLink" aria-label="Rutina en Casa, ir al inicio">
+      <a class="brand" href="#" id="brandLink" aria-label="Rutina para mi amor, ir al inicio">
         <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M3.5 8.5v7M17.5 6.5v11M20.5 8.5v7M6.5 12h11"/></svg>
+          <svg viewBox="0 0 64 64" role="img" aria-hidden="true">
+            <defs>
+              <clipPath id="brandHeartClip">
+                <path d="M32 57.5C24 50 5.5 38 5.5 23.5C5.5 13.5 13 6.5 22.2 6.5C27.4 6.5 31 9.6 32 13.8C33 9.6 36.6 6.5 41.8 6.5C51 6.5 58.5 13.5 58.5 23.5C58.5 38 40 50 32 57.5Z"/>
+              </clipPath>
+            </defs>
+            <path d="M32 57.5C24 50 5.5 38 5.5 23.5C5.5 13.5 13 6.5 22.2 6.5C27.4 6.5 31 9.6 32 13.8C33 9.6 36.6 6.5 41.8 6.5C51 6.5 58.5 13.5 58.5 23.5C58.5 38 40 50 32 57.5Z" fill="#14231e" opacity=".14" transform="translate(0 1.2)"/>
+            <g clip-path="url(#brandHeartClip)">
+              <rect x="0" y="0" width="64" height="23.5" fill="#D52B1E"/>
+              <rect x="0" y="23.5" width="64" height="17" fill="#F9E000"/>
+              <rect x="0" y="40.5" width="64" height="23.5" fill="#007A33"/>
+            </g>
+            <path d="M32 57.5C24 50 5.5 38 5.5 23.5C5.5 13.5 13 6.5 22.2 6.5C27.4 6.5 31 9.6 32 13.8C33 9.6 36.6 6.5 41.8 6.5C51 6.5 58.5 13.5 58.5 23.5C58.5 38 40 50 32 57.5Z" fill="none" stroke="#14231e" stroke-width="2.4" stroke-linejoin="round"/>
+            <text x="32" y="38.8" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="16" letter-spacing="-0.3" fill="#ffffff" stroke="#14231e" stroke-width="2.1" stroke-linejoin="round" paint-order="stroke fill">I+M</text>
+          </svg>
         </span>
         <span class="brand-text">
-          <strong>Rutina en Casa</strong>
+          <strong>Rutina para mi amor</strong>
           <small>2 días a la semana</small>
         </span>
       </a>
@@ -2683,9 +2707,9 @@
       }).join('\n');
 
       return {
-        _subject: 'Rutina en Casa · ' + routine.title + ' completada · ' + sessionDate.getDate() + '/' + pad2(sessionDate.getMonth() + 1) + '/' + sessionDate.getFullYear(),
+        _subject: 'Rutina para mi amor · ' + routine.title + ' completada · ' + sessionDate.getDate() + '/' + pad2(sessionDate.getMonth() + 1) + '/' + sessionDate.getFullYear(),
         _gotcha: '',
-        origen: 'Rutina en Casa (app web)',
+        origen: 'Rutina para mi amor (app)',
         fecha: key + ' · ' + formatDateLong(sessionDate),
         rutina: routine.title + ' (' + routine.dayName + ')',
         ejercicios_completados: routine.exercises.length + '/' + routine.exercises.length,
