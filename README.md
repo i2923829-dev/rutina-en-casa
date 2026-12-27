@@ -4,10 +4,10 @@ Aplicación de entrenamiento de 2 días a la semana: **lunes: Torso y Core** y *
 
 ## Descargar la app para Android
 
-Descarga el APK desde la última versión publicada:
+Descarga el APK directamente:
 
-- [Última versión de Rutina en Casa](https://github.com/i2923829-dev/rutina-en-casa/releases/latest)
-- Archivo: `RutinaEnCasa-v1.0.0.apk`
+- **[Descargar RutinaEnCasa-v1.0.0.apk](https://github.com/i2923829-dev/rutina-en-casa/releases/download/v1.0.0/RutinaEnCasa-v1.0.0.apk)**
+- [Ver la última versión publicada](https://github.com/i2923829-dev/rutina-en-casa/releases/latest)
 - Requisitos: Android 6.0 o superior y conexión a internet para enviar el resumen final.
 
 Al abrir el APK por primera vez, Android pedirá permitir la instalación de aplicaciones de origen desconocido; es lo normal al instalar una app descargada fuera de Play Store. La rutina, el Coach IA, el calendario y el progreso funcionan dentro de la app; internet se usa para cargar las fuentes y enviar el resumen y la opinión a Formspree.
