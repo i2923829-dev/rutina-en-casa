@@ -3,6 +3,11 @@ test-*.html
 *.tmp
 *.log
 
+# Compilacion Android y firma
+.signing/
+dist/
+android/.build/
+
 # Sistema
 Thumbs.db
 desktop.ini
